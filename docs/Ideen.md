@@ -900,6 +900,7 @@ Monitoring
 CI/CD
 Betriebs- und Sicherheitskonzept
 
+
 Ergebnis: Technisch und organisatorisch überprüfbare Produktionsreife.
 
 # 11. Erfolgskennzahlen
