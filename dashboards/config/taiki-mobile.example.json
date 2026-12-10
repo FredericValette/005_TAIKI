@@ -1,0 +1,23 @@
+{
+  "_comment": "Neutraler Mustereintrag; keine produktive SharePoint-Integration.",
+  "mode": "prototype",
+  "fictionalDataOnly": true,
+  "sharePoint": {
+    "baseUrl": "https://<tenant-placeholder>.sharepoint.com",
+    "libraries": {
+      "evidence": "<EVIDENCE_LIBRARY>",
+      "artifacts": "<ARTIFACT_LIBRARY>",
+      "reports": "<REPORT_LIBRARY>"
+    },
+    "views": {
+      "releaseReadiness": "<VIEW_NAME>",
+      "openRisks": "<VIEW_NAME>"
+    }
+  },
+  "permissions": "Spätere SharePoint-Berechtigungen müssen serverseitig oder durch SharePoint-Mechanismen unabhängig von dieser UI erzwungen werden.",
+  "capabilities": {
+    "read": false,
+    "write": false,
+    "sync": false
+  }
+}
