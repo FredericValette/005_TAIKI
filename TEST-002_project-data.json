@@ -1,0 +1,4150 @@
+{
+  "config": {
+    "project": "Modell TAIKI",
+    "code": "TEST-001",
+    "sharepoint": "https://atos365-my.sharepoint.com/:f:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI?d=w576fd892f5584d2d9266d1435a30f25d&csf=1&web=1&e=tKUpP7",
+    "manager": "TM",
+    "pm": "PM",
+    "customer": "Atos Digital Secure",
+    "ado": "",
+    "notes": "Template"
+  },
+  "templates": [
+    {
+      "templateId": "TPL-A01",
+      "artifactType": "A01",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Ziele und Scope",
+        "Testobjekte und Abgrenzung",
+        "Teststufen und Testarten",
+        "Methoden und Werkzeuge",
+        "Entry-/Exit-Kriterien",
+        "Umgebungen und Testdaten",
+        "Rollen und Governance",
+        "Risiken und Maßnahmen"
+      ]
+    },
+    {
+      "templateId": "TPL-A02",
+      "artifactType": "A02",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Geltungsbereich",
+        "Aktivitäten und Zeitplan",
+        "Meilensteine",
+        "Ressourcen",
+        "Abhängigkeiten",
+        "Lieferobjekte",
+        "Kommunikation",
+        "Freigaben"
+      ]
+    },
+    {
+      "templateId": "TPL-A03",
+      "artifactType": "A03",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Anforderungen",
+        "Testbarkeitskriterien",
+        "Technische Machbarkeit",
+        "Abhängigkeiten",
+        "Lücken",
+        "Empfehlungen"
+      ]
+    },
+    {
+      "templateId": "TPL-A04",
+      "artifactType": "A04",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Schätzmethode",
+        "Annahmen",
+        "Mengengerüst",
+        "Aufwand nach Rolle/Teststufe",
+        "Risiken und Bandbreite",
+        "Freigabe"
+      ]
+    },
+    {
+      "templateId": "TPL-A05",
+      "artifactType": "A05",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Management Summary",
+        "Schätzbasis",
+        "Szenarien",
+        "Empfehlung",
+        "Entscheidung und Auflagen"
+      ]
+    },
+    {
+      "templateId": "TPL-A06",
+      "artifactType": "A06",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Phasen",
+        "Randbedingungen",
+        "Meilensteine",
+        "Rollen und Kapazitäten",
+        "Kalender",
+        "Abhängigkeiten"
+      ]
+    },
+    {
+      "templateId": "TPL-A07",
+      "artifactType": "A07",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Referenzanforderung",
+        "Vorbedingungen",
+        "Testdaten",
+        "Schritte",
+        "Erwartetes Ergebnis",
+        "Priorität",
+        "Automatisierung"
+      ]
+    },
+    {
+      "templateId": "TPL-A08",
+      "artifactType": "A08",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Umgebung",
+        "Build",
+        "Zugriffe",
+        "Testdaten",
+        "Tools",
+        "Monitoring",
+        "Entry-Kriterien",
+        "Freigabe"
+      ]
+    },
+    {
+      "templateId": "TPL-A09",
+      "artifactType": "A09",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Ziele",
+        "Auswahlkriterien",
+        "Framework",
+        "Pipeline",
+        "Testdaten",
+        "Wartung",
+        "Reporting"
+      ]
+    },
+    {
+      "templateId": "TPL-A10",
+      "artifactType": "A10",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Gegenstand",
+        "Teilnehmende",
+        "Befunde",
+        "Entscheidung",
+        "Auflagen",
+        "Sign-off"
+      ]
+    },
+    {
+      "templateId": "TPL-A11",
+      "artifactType": "A11",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Risiko/Problem",
+        "Auswirkung",
+        "Wahrscheinlichkeit",
+        "Priorität",
+        "Maßnahme",
+        "Owner",
+        "Termin",
+        "Eskalationsstatus"
+      ]
+    },
+    {
+      "templateId": "TPL-A12",
+      "artifactType": "A12",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Ampelstatus",
+        "Fortschritt",
+        "Ergebnisse",
+        "Metriken",
+        "Risiken",
+        "Defects",
+        "Meilensteine",
+        "Entscheidungsbedarf"
+      ]
+    },
+    {
+      "templateId": "TPL-A13",
+      "artifactType": "A13",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Ticket-ID",
+        "Schweregrad",
+        "Status",
+        "Owner",
+        "Zieltermin",
+        "Root Cause",
+        "Retest",
+        "Disposition"
+      ]
+    },
+    {
+      "templateId": "TPL-A14",
+      "artifactType": "A14",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Scope und Ausführung",
+        "Ergebnisse und Metriken",
+        "Exit-Kriterien",
+        "Offene Defects",
+        "Restrisiken",
+        "Abweichungen",
+        "Empfehlung",
+        "Freigabe"
+      ]
+    },
+    {
+      "templateId": "TPL-A15",
+      "artifactType": "A15",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Soll/Ist-Abweichung",
+        "Ursache",
+        "Auswirkung",
+        "Korrekturmaßnahme",
+        "Owner",
+        "Termin",
+        "Wirksamkeitsprüfung"
+      ]
+    },
+    {
+      "templateId": "TPL-A16",
+      "artifactType": "A16",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Gate und Scope",
+        "Prüfkriterien",
+        "Evidenz",
+        "Befunde und Schweregrad",
+        "Maßnahmen/RCA",
+        "Entscheidung"
+      ]
+    },
+    {
+      "templateId": "TPL-A17",
+      "artifactType": "A17",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Beobachtung",
+        "Ursache",
+        "Lernpunkt",
+        "Verbesserung",
+        "Business Impact",
+        "Owner",
+        "Nachverfolgung"
+      ]
+    },
+    {
+      "templateId": "TPL-A18",
+      "artifactType": "A18",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Thema",
+        "Zielgruppe",
+        "Material",
+        "Termin",
+        "Durchführung",
+        "Teilnahme",
+        "Offene Punkte"
+      ]
+    },
+    {
+      "templateId": "TPL-A19",
+      "artifactType": "A19",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Requirement-ID",
+        "Akzeptanzkriterium",
+        "Testfall-ID",
+        "Ausführungsstatus",
+        "Defect-ID",
+        "Abdeckung"
+      ]
+    },
+    {
+      "templateId": "TPL-A20",
+      "artifactType": "A20",
+      "version": "1.0",
+      "format": "markdown",
+      "sections": [
+        "Lauf/Build",
+        "Testfall",
+        "Ergebnis",
+        "Zeitpunkt",
+        "Tester",
+        "Evidenz",
+        "Defect"
+      ]
+    }
+  ],
+  "pmoAgents": [
+    {
+      "agentId": "AGT-A01",
+      "name": "Concept-Guard",
+      "artifactType": "A01",
+      "templateId": "TPL-A01",
+      "mode": "event+scheduled",
+      "triggers": [
+        "workitem.updated:Epic/Feature",
+        "git.push:arch-docs"
+      ],
+      "lastRunAt": "2026-11-20T08:56:58.982Z",
+      "lastCorrelationId": "corr-hhpz02",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A02",
+      "name": "Schedule-Sync",
+      "artifactType": "A02",
+      "templateId": "TPL-A02",
+      "mode": "event+scheduled",
+      "triggers": [
+        "iteration.updated",
+        "cron:weekly_mon_0700"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-dy9n3w",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A03",
+      "name": "Req-Analyzer",
+      "artifactType": "A03",
+      "templateId": "TPL-A03",
+      "mode": "event+scheduled",
+      "triggers": [
+        "workitem.created:Requirement",
+        "workitem.updated:Spec"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-uxs6kn",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A04",
+      "name": "Effort-Estimator",
+      "artifactType": "A04",
+      "templateId": "TPL-A04",
+      "mode": "event+scheduled",
+      "triggers": [
+        "workitem.created:Scope",
+        "testrun.completed:velocity_drift"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-3urn1m",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A05",
+      "name": "Pitch-Compiler",
+      "artifactType": "A05",
+      "templateId": "TPL-A05",
+      "mode": "event+scheduled",
+      "triggers": [
+        "artifact.updated:A04",
+        "milestone.approaching:Planning"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-vhag9g",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A06",
+      "name": "Dependency-Tracker",
+      "artifactType": "A06",
+      "templateId": "TPL-A06",
+      "mode": "event+scheduled",
+      "triggers": [
+        "iteration.updated",
+        "dependency.changed"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-qtqpuo",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A07",
+      "name": "TestDesign-Bot",
+      "artifactType": "A07",
+      "templateId": "TPL-A07",
+      "mode": "event+scheduled",
+      "triggers": [
+        "workitem.state:ReadyForTest",
+        "bug.reopened"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-d578mn",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A08",
+      "name": "Readiness-Prober",
+      "artifactType": "A08",
+      "templateId": "TPL-A08",
+      "mode": "event+scheduled",
+      "triggers": [
+        "build.completed:RC",
+        "env.healthcheck"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.427Z",
+      "lastCorrelationId": "corr-md5j8d",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A09",
+      "name": "AutoTest-Architect",
+      "artifactType": "A09",
+      "templateId": "TPL-A09",
+      "mode": "event+scheduled",
+      "triggers": [
+        "repo.pipeline.updated",
+        "testcases.marked_automatable"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-232dph",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A10",
+      "name": "Signoff-Recorder",
+      "artifactType": "A10",
+      "templateId": "TPL-A10",
+      "mode": "event+scheduled",
+      "triggers": [
+        "testphase.completed",
+        "pr.approved"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-q1v7d2",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A11",
+      "name": "Risk-Sentinel",
+      "artifactType": "A11",
+      "templateId": "TPL-A11",
+      "mode": "event+scheduled",
+      "triggers": [
+        "bug.created:Sev1",
+        "env.outage",
+        "cron:weekly_risk"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-9j6pw8",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A12",
+      "name": "Status-Reporter",
+      "artifactType": "A12",
+      "templateId": "TPL-A12",
+      "mode": "event+scheduled",
+      "triggers": [
+        "cron:weekly_thu_1400",
+        "risk.escalated:Red"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-bm9goa",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A13",
+      "name": "Defect-Triage",
+      "artifactType": "A13",
+      "templateId": "TPL-A13",
+      "mode": "event+scheduled",
+      "triggers": [
+        "bug.created",
+        "bug.updated",
+        "cron:daily_0830"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-ss6bg4",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A14",
+      "name": "Closure-Compiler",
+      "artifactType": "A14",
+      "templateId": "TPL-A14",
+      "mode": "event+scheduled",
+      "triggers": [
+        "testphase.completed",
+        "release.deployed"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-ja1mjt",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A15",
+      "name": "Deviation-Tracker",
+      "artifactType": "A15",
+      "templateId": "TPL-A15",
+      "mode": "event+scheduled",
+      "triggers": [
+        "schedule.slip > 10%",
+        "effort.variance > 15%"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-kk972h",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A16",
+      "name": "Gatekeeper",
+      "artifactType": "A16",
+      "templateId": "TPL-A16",
+      "mode": "event+scheduled",
+      "triggers": [
+        "gate.scheduled",
+        "artifact.approved"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-bod3vn",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A17",
+      "name": "Retro-Harvester",
+      "artifactType": "A17",
+      "templateId": "TPL-A17",
+      "mode": "event+scheduled",
+      "triggers": [
+        "sprint.closed",
+        "testphase.completed"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-e9c1d3",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A18",
+      "name": "Knowledge-Curator",
+      "artifactType": "A18",
+      "templateId": "TPL-A18",
+      "mode": "event+scheduled",
+      "triggers": [
+        "handover.scheduled",
+        "onboarding.started"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-pv4xk1",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A19",
+      "name": "Trace-Linker",
+      "artifactType": "A19",
+      "templateId": "TPL-A19",
+      "mode": "event+scheduled",
+      "triggers": [
+        "workitem.linked",
+        "testcase.updated"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-eja70e",
+      "driftStatus": "ok",
+      "active": false
+    },
+    {
+      "agentId": "AGT-A20",
+      "name": "Run-Logger",
+      "artifactType": "A20",
+      "templateId": "TPL-A20",
+      "mode": "event+scheduled",
+      "triggers": [
+        "testrun.completed",
+        "pipeline.test.finished"
+      ],
+      "lastRunAt": "2026-11-20T08:53:34.428Z",
+      "lastCorrelationId": "corr-8ueb4y",
+      "driftStatus": "ok",
+      "active": false
+    }
+  ],
+  "artifacts": [
+    {
+      "templateId": "TPL-A01",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A01",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:56:58.982Z",
+      "id": "A01-001",
+      "type": "A01",
+      "title": "Testkonzept / Teststrategie",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "Frederic Valette",
+      "due": "2026-11-20",
+      "risk": "hoch",
+      "approver": "Frederic Valette",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A01-001_Testkonzept_Teststrategie.md?d=w27630d6e04bc4a96b7bcaa2f65f05f36&csf=1&web=1&e=wby0aK",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:57:20.094Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-0akjpy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:33.890Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-60g0p2"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-psbh69"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:03.648Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-z80cn5"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-yie21a"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-nwl4a7"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-rktt83"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:39:02.615Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-pkspey"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.234Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-z5d84z"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-6489kd"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-mobh70"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-8sj5oz"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-176bbb"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-ml06o8"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-kngrb8"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-dtjk1o"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-g1gsfk"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-cqjfh6"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.715Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-xfolow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:38:12.911Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-icf9ro"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-i9xyjd"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-wqigfo"
+        },
+        {
+          "status": "Freigegeben",
+          "at": "2026-11-20T08:52:58.989Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "In Anwendung",
+          "at": "2026-11-20T08:53:07.995Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-1q9wgk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-209ye8"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:39.091Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Freigegeben",
+          "at": "2026-11-20T08:53:40.445Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:56:58.982Z",
+          "actor": "PMO-Agent:Concept-Guard",
+          "correlationId": "corr-hhpz02"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A02",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A02",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A02-002",
+      "type": "A02",
+      "title": "Testplan",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "kritisch",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A02-002_Testplan.md?d=we529ddec034449cebcd786fca6e9c56a&csf=1&web=1&e=EDatnp",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-tb641h"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-hh3nlt"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:06.620Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-z6l58q"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-j4t5gv"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-arex4d"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-6posm1"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-yvjku8"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-1og7ea"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-wp3zbw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-v4ezso"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-a6a5sb"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:10.850Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:13.569Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:14.263Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-3fb1v1"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-q5u2va"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-o99i1s"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:41.460Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-l2yxkk"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-otzhds"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.715Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-zi9yd0"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-yjl5ev"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-x1rv2m"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-uymwn9"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Schedule-Sync",
+          "correlationId": "corr-dy9n3w"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A03",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A03",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A03-003",
+      "type": "A03",
+      "title": "Testbarkeits- & Machbarkeitsanalyse",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A03-003_Testbarkeits_Machbarkeitsanalyse.md?d=w4a1f307ab5e94259ad0f664acc19be3f&csf=1&web=1&e=z6xgTC",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-wfyfpp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-omryn1"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:09.433Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-aidt1j"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-ik9oge"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-gthkq1"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-khaxq6"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-cslid9"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-mhjajm"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-3vko2z"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-ogx0wk"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-8a4sk6"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-vd8afj"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-d3bnvb"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-x8cx55"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-bey67t"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-duovyy"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-wybdwp"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-gt7ccw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-605nkb"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-wlk8iw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Req-Analyzer",
+          "correlationId": "corr-uxs6kn"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A04",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A04",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A04-004",
+      "type": "A04",
+      "title": "Test-Aufwandsschätzung",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A04-004_Test_Aufwandssch%C3%A4tzung.md?d=w4eae7743098c461d84f3e460cac4e605&csf=1&web=1&e=eyZkuy",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-1kcdcs"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-tgk85m"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:11.525Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-ng3zow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-262gss"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-1sh6aa"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-hvjm1e"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-rjqpue"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-nf4k53"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-s5se2x"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-2ik6ba"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-jp91gz"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-o74mav"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-kjzb3y"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-dkdxtq"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-s2kb4t"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-cl1mot"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-9vxqc7"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-dt0hsk"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-zbht86"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-shmvou"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Effort-Estimator",
+          "correlationId": "corr-3urn1m"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A05",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A05",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A05-005",
+      "type": "A05",
+      "title": "Schätzungspräsentation & Entscheidungsprotokoll",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "niedrig",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A05-005_Sch%C3%A4tzungspr%C3%A4sentation_Entscheidungsprotokoll.md?d=wc2f07a9665e2425fa3028242b7123c3e&csf=1&web=1&e=EygkmS",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-s4fhp6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-762za1"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-luhnrh"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:34:45.238Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-nrog20"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-w5zldp"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-06khxo"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-ws3zx2"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-56wnb4"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-h5630a"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-6vatvw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-6li82i"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-t9rrdg"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-ks9t54"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-qvgcyt"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-am26y9"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-p0gxiw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-nw4vd6"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-cw3kuo"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-tf76hw"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-hcvins"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Pitch-Compiler",
+          "correlationId": "corr-vhag9g"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A06",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A06",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A06-006",
+      "type": "A06",
+      "title": "Testphasen- & Ressourcenplan",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A06-006_Testphasen_Ressourcenplan.md?d=wec54acf33bba4d8687f64374d5255e32&csf=1&web=1&e=6fNnWp",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-r656na"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-v5c6cr"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-3yk9jt"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:18.494Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-d4yvdz"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-jcvad4"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-r3jrei"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-7e1eyz"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-7rv38j"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-qz8uwd"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-bfrdqe"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-9mqk42"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-w9gode"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-sxv27n"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-oz3m7u"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-bmga1w"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-ongg0l"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-o6tdi2"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-b5mrwj"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-3p12c2"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-4h62qt"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Dependency-Tracker",
+          "correlationId": "corr-qtqpuo"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A07",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A07",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A07-007",
+      "type": "A07",
+      "title": "Testfälle & Testszenarien",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A07-007_Testf%C3%A4lle_Testszenarien.md?d=w814fb7531a7f4615ae5238d0f76cd839&csf=1&web=1&e=VgndV5",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-z0ioe4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-c1cw4u"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-558cci"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:29.195Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-2l7p0b"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-6u3sdh"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-2z0hw8"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:37:06.124Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-rpa7kq"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-v2ge09"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-kujanl"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-ecggjh"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-4igwev"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-l7nqz5"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-abs1s5"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-vvicai"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-05n3r6"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-fw4fyd"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-inttm4"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-3lskfc"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-r0ubvp"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-7t1of3"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-2vsimt"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:TestDesign-Bot",
+          "correlationId": "corr-d578mn"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A08",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A08",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.427Z",
+      "id": "A08-008",
+      "type": "A08",
+      "title": "Test Readiness Checklist",
+      "status": "Review",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "https://atos365-my.sharepoint.com/:t:/r/personal/frederic_valette_atos_net/Documents/Documents/TAIKI/A08-008_Test_Readiness_Checklist.md?d=wc3dfc8e65d3b426c91c01d48f1c6198a&csf=1&web=1&e=A7BPjg",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.427Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-w09ywp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-a35056"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.068Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-7z1o06"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:47.848Z",
+          "actor": "Review-Workflow"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-x0odic"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-zv1pbo"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-929imo"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-6y652x"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-ou8ezv"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-ufk8bx"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-au0wb0"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-7eptwf"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-llya55"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-l8cnpo"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-f0he2t"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-1pwfty"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-w4bv9h"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-e0y7s7"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-b61pa3"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-kmkuyl"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-r4j2j3"
+        },
+        {
+          "status": "Review",
+          "at": "2026-11-20T08:53:34.427Z",
+          "actor": "PMO-Agent:Readiness-Prober",
+          "correlationId": "corr-md5j8d"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A09",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A09",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A09-009",
+      "type": "A09",
+      "title": "Testautomatisierungsplan",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "niedrig",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-p1uylv"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-13cffk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-a04d1y"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-l0k9z6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-mm6psu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-is495h"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-ahcidi"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-36ukre"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-c2uu7m"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-xr3hf4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-6kqh8f"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-34bwz5"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-ereb5f"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-wefuk2"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-6ivz8y"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-8dbcg6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-sxxw6l"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-t3de4g"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-g9oujn"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-3abryz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:AutoTest-Architect",
+          "correlationId": "corr-232dph"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A10",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A10",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A10-010",
+      "type": "A10",
+      "title": "Review- & Testabnahmeprotokoll",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-rirmrd"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-300s68"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-g01igq"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-umut9c"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-ap32wx"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-u8hutp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-3h148l"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-1j8kla"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-3qlvzo"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-nt1ymu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-rjhu62"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-f7pycg"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-ijx86w"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-nj2sn0"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-vy6wq4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-owjq2u"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-kqveww"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-hecfck"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-h40ymg"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-unf1dv"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Signoff-Recorder",
+          "correlationId": "corr-q1v7d2"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A11",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A11",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A11-011",
+      "type": "A11",
+      "title": "Risiko- & Eskalationsregister",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-pp37y1"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-nlcp9s"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-i27enl"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-wwhcap"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-0azeqs"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-1ef1h3"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-rpfn0v"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-i9j9s6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-476858"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-m85vb6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-nseg9a"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:10.850Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:13.569Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:14.263Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-82rdzn"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-1srdzf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-ez8k0i"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:41.460Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-8eajbc"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-t91uja"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-0z1sfn"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-yaitu8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-56sqyg"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-qrwe2a"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Risk-Sentinel",
+          "correlationId": "corr-9j6pw8"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A12",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A12",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A12-012",
+      "type": "A12",
+      "title": "Test-Projektstatusbericht",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-b2hgmb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-oz0wmw"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-t8g4gg"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-yyff7m"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-tof3un"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-ely7yv"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-acd8n8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-7gbe8u"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-x2nglf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-osq5h4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-91yh9o"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:10.850Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:13.569Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:14.263Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.451Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-gvg90i"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-b6mnsq"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-wvrms5"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:41.460Z",
+          "actor": "AzureDevOps:ChangeEvent (Drift)"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-k1yram"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-0udxbf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-i5xba9"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-hdm236"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-3liden"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-giju41"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Status-Reporter",
+          "correlationId": "corr-bm9goa"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A13",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A13",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A13-013",
+      "type": "A13",
+      "title": "Defect Register / Ticket-Verknüpfung",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-4lzyrd"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-rxmr2b"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-egbh58"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-l4qzz6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-4d8lbs"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-8c0izy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-r8m9fq"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-k6srsf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-6viubz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-r4yqgu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-fg77ql"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-64ezrh"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-sfwik6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-h6znvy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-z19w9j"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-w4avsc"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-gctsad"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-0q06sx"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-oqaalb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-6994nf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Defect-Triage",
+          "correlationId": "corr-ss6bg4"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A14",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A14",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A14-014",
+      "type": "A14",
+      "title": "Testabschlussbericht",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-ckgw41"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-k7iqk9"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-56wl60"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-9sb34t"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-qepakj"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-njmve3"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-70f1gf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-j9dpj8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-z1vimn"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-t7ib2f"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-5mbotk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-8re80z"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-sdsjnk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-d79c3l"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-ju8g3e"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-d8yn51"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-tztk3j"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-h50xny"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-3hrxe0"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-wyb3wh"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Closure-Compiler",
+          "correlationId": "corr-ja1mjt"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A15",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A15",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A15-015",
+      "type": "A15",
+      "title": "Abweichungs- & Maßnahmenplan",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-n15onp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-9mv8vu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-n7iwqi"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-f3mnat"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-stdqmc"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-pv4y1l"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-moe6jr"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-vtsmik"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-8j9hih"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-w4dzoh"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-lnfk8n"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-p2d64j"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-hmtoz7"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-ez7tho"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-716njw"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-jdael3"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-etmbbd"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-h3g8rz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-aizu7s"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-p55wk4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Deviation-Tracker",
+          "correlationId": "corr-kk972h"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A16",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A16",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A16-016",
+      "type": "A16",
+      "title": "Quality-Gate-Assessment",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-o1bogu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-lm7pqp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-k8sq3h"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-wfnrrs"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-k2k2lk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-zdcbiu"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-vybglz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-ccgtuj"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-qsd908"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-t90u3w"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-tp9maa"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-hawq54"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-bbda1y"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-1ot6yy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-9vx5ex"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-ffh4ci"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-zvkvmk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-9mmkkc"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-51ds7q"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-zngg48"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Gatekeeper",
+          "correlationId": "corr-bod3vn"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A17",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A17",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A17-017",
+      "type": "A17",
+      "title": "Lessons Learned & CI Log",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-8lekv0"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-38p9d8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-jgz3nt"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-wzr2to"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-i9a551"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-54itwz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-9rbebc"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-u6bhtt"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-48gkk7"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-5d4sv8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-0rrp3i"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-7rtukb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-07khxy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-4cktb1"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-9051c8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-k0dvj7"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-2duif8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-ff2vj9"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-hnhvpv"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-1tpazs"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Retro-Harvester",
+          "correlationId": "corr-e9c1d3"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A18",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A18",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A18-018",
+      "type": "A18",
+      "title": "Wissenstransferprotokoll",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-jqsk4a"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-h79j1c"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-xph6hf"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-xssr9b"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-1fgz4k"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-fpyjr4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-65na5q"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-7ehftm"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-247ras"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-f1z6y3"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-o6apu6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-br1vp2"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-rw1dwo"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-f5p4em"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-p4vsl4"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-a4utq8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-i8vib2"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-ocnxtj"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-vx636g"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-szn5ve"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Knowledge-Curator",
+          "correlationId": "corr-pv4xk1"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A19",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A19",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A19-019",
+      "type": "A19",
+      "title": "Traceability Matrix",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-c1f70c"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-h831cv"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-4xncmn"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-97y87g"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-n0qfqg"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-bqr4vt"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-tdm9lq"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-8px74n"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-et0ivt"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-heod8j"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.429Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-6grua6"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-22h13d"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-dqtcxz"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-52wpia"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-dhjh6b"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-lf79z8"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-r40s0h"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-soo31f"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-e0npbb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-v8y9li"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Trace-Linker",
+          "correlationId": "corr-eja70e"
+        }
+      ]
+    },
+    {
+      "templateId": "TPL-A20",
+      "templateVersion": "1.0",
+      "pmoAgentId": "AGT-A20",
+      "driftDetected": false,
+      "lastSyncedAt": "2026-11-20T08:53:34.428Z",
+      "id": "A20-020",
+      "type": "A20",
+      "title": "Test Execution Log",
+      "status": "Entwurf",
+      "version": "0.1",
+      "owner": "",
+      "due": "",
+      "risk": "mittel",
+      "approver": "",
+      "link": "",
+      "ado": "",
+      "note": "",
+      "updated": "2026-11-20T08:53:34.428Z",
+      "history": [
+        {
+          "status": "Geplant",
+          "at": "2026-11-19T12:48:14.543Z",
+          "actor": "Template-Init"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T13:01:22.416Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-p2zc9h"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:14:54.077Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-royoqy"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:33:35.069Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-v8wwmt"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:35:56.825Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-ok7d5i"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:03.591Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-5f54qb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:36:09.888Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-8sa7dr"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-19T15:40:27.235Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-r4d51k"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:33:58.376Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-ihs80k"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:23.909Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-tjekwb"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:54:31.537Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-f89e9v"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:08.430Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-0zjnno"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T07:55:17.452Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-b1e4x3"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:28.331Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-z5bzrp"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:35.096Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-fvmr1y"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:42.902Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-ykb0kk"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:35:47.718Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-0axveo"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:37:49.716Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-kkwkhj"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:41:41.823Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-hzaji2"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:50:35.961Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-ja8j6f"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:10.053Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-t3fqov"
+        },
+        {
+          "status": "Entwurf",
+          "at": "2026-11-20T08:53:34.428Z",
+          "actor": "PMO-Agent:Run-Logger",
+          "correlationId": "corr-8ueb4y"
+        }
+      ]
+    }
+  ],
+  "exportedAt": "2026-12-01T09:28:00.197Z",
+  "metrics": {
+    "total": 20,
+    "requiredCount": 18,
+    "doneReqCount": 0,
+    "reqPct": 0,
+    "linked": 8,
+    "overdue": 1,
+    "driftCount": 0,
+    "conformCount": 20,
+    "conformPct": 100,
+    "syncedCount": 20,
+    "syncPct": 100,
+    "activeAgents": 0
+  },
+  "schemaVersion": "2.0",
+  "appVersion": "2.0.0-test002",
+  "project": {
+    "id": "TEST-002",
+    "name": "TEST-002",
+    "modelSource": "TAIKI Testmanagement Lifecycle Model (TEST-001 equivalent)",
+    "purpose": "Steuerung des vollständigen Testmanagement-Lifecycles mit Evidence Pack und Quality Gates",
+    "release": "TBD",
+    "assessmentPeriod": "TBD",
+    "businessOwner": "TBD",
+    "testManager": "TBD",
+    "reviewer": "TBD",
+    "approver": "TBD",
+    "createdAt": "2026-11-27",
+    "overallStatus": "NOT ASSESSABLE",
+    "gateStatus": "NOT ASSESSABLE"
+  },
+  "agents": [
+    {
+      "id": "AG-TSTRATEGY-01",
+      "role": "Test Strategy Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-PLANNING-01",
+      "role": "Test Planning Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-CASE-01",
+      "role": "Test Design Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-DATA-01",
+      "role": "Test Data Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-ENV-01",
+      "role": "Environment Readiness Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-EXECUTION-01",
+      "role": "Test Execution Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-TRACE-01",
+      "role": "Traceability & Coverage Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-RISK-01",
+      "role": "Risk Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-DEFECT-01",
+      "role": "Defect Intelligence Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-REPORTING-01",
+      "role": "Reporting Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-QUALITY-01",
+      "role": "Quality Gate Agent",
+      "mode": "advisory",
+      "version": "1.0",
+      "humanAccountability": "Gate-Freigabe nur durch Approver"
+    },
+    {
+      "id": "AG-PERFORMANCE-01",
+      "role": "Performance Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-SECURITY-01",
+      "role": "Security Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Fachstelle prüft Security-Risiken"
+    }
+  ],
+  "qualityGates": {
+    "QG200": [
+      {
+        "criterion": "Requirements-Baseline versioniert und freigegeben",
+        "threshold": "100 % der in-scope Anforderungen freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Akzeptanzkriterien testbar und eindeutig",
+        "threshold": "100 % der verpflichtenden Anforderungen",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Risiken bewertet und High/Critical kontrolliert",
+        "threshold": "0 unkontrollierte Critical; High mit Owner/Termin",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Testkonzept und Testplan geprüft",
+        "threshold": "A01 und A02 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Traceability bis Testbedingung hergestellt",
+        "threshold": "100 % der verpflichtenden Anforderungen",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ],
+    "QG400": [
+      {
+        "criterion": "Testfälle zu Anforderungen und Risiken verknüpft",
+        "threshold": "100 % Pflichtumfang",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Testumgebung und Testdaten bereit",
+        "threshold": "Readiness bestätigt",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Pflichttests ausgeführt",
+        "threshold": "100 % oder formal akzeptierte Ausnahme",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Keine unkontrollierten Critical/High Defects",
+        "threshold": "Critical = 0; High kontrolliert",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Retest- und Regressionsevidenz vorhanden",
+        "threshold": "100 % geschlossener relevanter Defects",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Performance- und Security-Kriterien erfüllt",
+        "threshold": "Projekt-Akzeptanzkriterien erfüllt",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ],
+    "QG600": [
+      {
+        "criterion": "Testabschlussbericht freigegeben",
+        "threshold": "A15 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Restrisiken explizit akzeptiert",
+        "threshold": "Alle High-Risiken mit Approver-Entscheid",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Abnahme dokumentiert",
+        "threshold": "A19 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Übergabe, Betrieb und Support vorbereitet",
+        "threshold": "Handover-Checkliste vollständig",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Offene Aktionen mit Owner und Termin",
+        "threshold": "100 % zugeordnet",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Evidence Pack vollständig und archiviert",
+        "threshold": "100 % Mandatory Evidence",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ]
+  },
+  "risks": []
+}

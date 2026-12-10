@@ -1,0 +1,124 @@
+{
+  "INPUT": {
+    "project": "TEST-002",
+    "requestedOutcome": "Project structure and adjusted SPA",
+    "sourceModel": "Documented TAIKI model; original TEST-001 SPA unavailable"
+  },
+  "ANALYSIS": {
+    "method": "Reproducible baseline generation using governance hierarchy, artifact registry, traceability, metrics/drift and gate criteria",
+    "limitations": [
+      "No original TEST-001 SPA",
+      "No project-specific execution evidence"
+    ]
+  },
+  "OUTPUT": {
+    "structureRoot": "TEST-002/",
+    "spa": "12_SPA/TAIKI_Testmanagement_Lifecycle_SPA_TEST-002.html",
+    "schemaVersion": "2.0"
+  },
+  "EVIDENCE": [
+    {
+      "id": "E-001",
+      "source": "Delivery Quality Assurance Services Process",
+      "version": "2.0 / 0002779",
+      "date": "2025-09-29",
+      "owner": "Document Owner: Prashant Kshirsagar",
+      "relevance": "Interne DQA-Grundlage für QG200, QG400, QG600 und Assessment-/Action-Workflow",
+      "freshness": "Final; retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "HIGH"
+    },
+    {
+      "id": "E-002",
+      "source": "Function-Demand-Quality.aspx",
+      "version": "last modified 2025-05-20",
+      "date": "2025-05-20",
+      "owner": "Ralf Thomas",
+      "relevance": "Quality & Compliancy Einstieg und Verweis auf EIMS/Document Control",
+      "freshness": "retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "MEDIUM"
+    },
+    {
+      "id": "E-003",
+      "source": "SKILL.txt – PMO / TAIKI ISTQB & DQA Governance Guardrail",
+      "version": "last modified 2026-11-19",
+      "date": "2026-11-19",
+      "owner": "Frédéric Valette",
+      "relevance": "Dokumentiertes SPA-Modell mit A01–A20, Agents/Templates, Metrics/Drift, Traceability und Import-Migration",
+      "freshness": "retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "HIGH"
+    },
+    {
+      "id": "E-004",
+      "source": "Original TEST-001 SPA",
+      "version": "unknown",
+      "date": "unknown",
+      "owner": "unknown",
+      "relevance": "Erforderlich für exakte 1:1-Parität",
+      "freshness": "not provided / not found",
+      "classification": "MISSING EVIDENCE",
+      "strength": "NO EVIDENCE"
+    }
+  ],
+  "RISKS": [
+    {
+      "id": "R-INIT-001",
+      "level": "HIGH",
+      "impact": 4,
+      "probability": 4,
+      "score": 16,
+      "reason": "Originale TEST-001-SPA und deren exakte Datenstruktur lagen bei der Ableitung nicht vor.",
+      "owner": "Project Owner (TBD)",
+      "dueDate": "",
+      "mitigation": "Diff gegen Original-TEST-001 durchführen und Migration bestätigen.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R-INIT-002",
+      "level": "HIGH",
+      "impact": 4,
+      "probability": 3,
+      "score": 12,
+      "reason": "Owner, Reviewer, Approver, Release und Akzeptanzschwellen sind noch nicht projektspezifisch befüllt.",
+      "owner": "Project Owner (TBD)",
+      "dueDate": "",
+      "mitigation": "Projekt-Setup vervollständigen und Gate-Kriterien genehmigen.",
+      "status": "OPEN"
+    }
+  ],
+  "DEPENDENCIES": [
+    {
+      "id": "D-001",
+      "dependency": "Original TEST-001 SPA for exact parity validation",
+      "status": "MISSING"
+    },
+    {
+      "id": "D-002",
+      "dependency": "Project-specific roles, dates, acceptance criteria, tool URLs",
+      "status": "TBD"
+    }
+  ],
+  "CONFIDENCE": {
+    "level": "MEDIUM",
+    "rationale": "High confidence in governance structure; medium confidence in 1:1 parity without original TEST-001 SPA."
+  },
+  "OVERALL STATUS": "NOT ASSESSABLE",
+  "QUALITY GATE": "NOT ASSESSABLE",
+  "TOP RISKS": [
+    "Missing original TEST-001 SPA",
+    "Missing project-specific roles, criteria and evidence"
+  ],
+  "REQUIRED ACTIONS": [
+    "Provide/compare original TEST-001 SPA",
+    "Complete project setup",
+    "Populate evidence and re-assess gates"
+  ],
+  "MISSING EVIDENCE": [
+    "Original TEST-001 SPA",
+    "Release and assessment period",
+    "Owner/Reviewer/Approver",
+    "Requirements, tests, results, defects, acceptance evidence"
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "AG-TSTRATEGY-01",
+    "role": "Test Strategy Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-PLANNING-01",
+    "role": "Test Planning Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-CASE-01",
+    "role": "Test Design Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-DATA-01",
+    "role": "Test Data Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-ENV-01",
+    "role": "Environment Readiness Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-EXECUTION-01",
+    "role": "Test Execution Agent",
+    "mode": "bounded",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-TRACE-01",
+    "role": "Traceability & Coverage Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-RISK-01",
+    "role": "Risk Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-DEFECT-01",
+    "role": "Defect Intelligence Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-REPORTING-01",
+    "role": "Reporting Agent",
+    "mode": "assistive",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-QUALITY-01",
+    "role": "Quality Gate Agent",
+    "mode": "advisory",
+    "version": "1.0",
+    "humanAccountability": "Gate-Freigabe nur durch Approver"
+  },
+  {
+    "id": "AG-PERFORMANCE-01",
+    "role": "Performance Agent",
+    "mode": "bounded",
+    "version": "1.0",
+    "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+  },
+  {
+    "id": "AG-SECURITY-01",
+    "role": "Security Agent",
+    "mode": "bounded",
+    "version": "1.0",
+    "humanAccountability": "Fachstelle prüft Security-Risiken"
+  }
+]

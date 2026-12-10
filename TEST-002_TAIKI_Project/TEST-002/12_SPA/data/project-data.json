@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": "2.0",
+  "appVersion": "2.0.0-test002",
+  "exportedAt": "2026-11-27T12:26:24+01:00",
+  "project": {
+    "id": "TEST-002",
+    "name": "TEST-002",
+    "modelSource": "TAIKI Testmanagement Lifecycle Model (TEST-001 equivalent)",
+    "purpose": "Steuerung des vollständigen Testmanagement-Lifecycles mit Evidence Pack und Quality Gates",
+    "release": "TBD",
+    "assessmentPeriod": "TBD",
+    "businessOwner": "TBD",
+    "testManager": "TBD",
+    "reviewer": "TBD",
+    "approver": "TBD",
+    "createdAt": "2026-11-27",
+    "overallStatus": "NOT ASSESSABLE",
+    "gateStatus": "NOT ASSESSABLE"
+  },
+  "artifacts": [
+    {
+      "id": "A01",
+      "name": "Testkonzept",
+      "folder": "02_Test_Planning/01_Strategy",
+      "gate": "QG200",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-CONCEPT",
+      "templateVersion": "1.0",
+      "agentId": "AG-TSTRATEGY-01",
+      "trigger": "RequirementChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG200"
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "name": "Testplan und Terminplan",
+      "folder": "02_Test_Planning/02_Plan_Schedule",
+      "gate": "QG200",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-PLAN",
+      "templateVersion": "1.0",
+      "agentId": "AG-PLANNING-01",
+      "trigger": "PlanChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG200"
+        ]
+      }
+    },
+    {
+      "id": "A03",
+      "name": "Testbedingungen und Testszenarien",
+      "folder": "03_Test_Analysis_Design/01_Conditions_Scenarios",
+      "gate": "QG200",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-SCENARIOS",
+      "templateVersion": "1.0",
+      "agentId": "AG-CASE-01",
+      "trigger": "RequirementChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG200"
+        ]
+      }
+    },
+    {
+      "id": "A04",
+      "name": "Testfälle",
+      "folder": "03_Test_Analysis_Design/02_Test_Cases",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-CASES",
+      "templateVersion": "1.0",
+      "agentId": "AG-CASE-01",
+      "trigger": "RequirementChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A05",
+      "name": "Testdatenkonzept",
+      "folder": "03_Test_Analysis_Design/03_Test_Data",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-DATA",
+      "templateVersion": "1.0",
+      "agentId": "AG-DATA-01",
+      "trigger": "DataChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A06",
+      "name": "Testumgebungs-Readiness",
+      "folder": "04_Test_Implementation/02_Environment",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-ENV-READINESS",
+      "templateVersion": "1.0",
+      "agentId": "AG-ENV-01",
+      "trigger": "EnvironmentChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A07",
+      "name": "Testdurchführungsplan",
+      "folder": "05_Test_Execution/01_Cycles",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-EXECUTION-PLAN",
+      "templateVersion": "1.0",
+      "agentId": "AG-EXECUTION-01",
+      "trigger": "CyclePlanned",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A08",
+      "name": "Testprotokolle",
+      "folder": "05_Test_Execution/01_Cycles",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-EXECUTION-LOG",
+      "templateVersion": "1.0",
+      "agentId": "AG-EXECUTION-01",
+      "trigger": "TestExecuted",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A09",
+      "name": "Testergebnisse",
+      "folder": "05_Test_Execution/02_Results",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-RESULTS",
+      "templateVersion": "1.0",
+      "agentId": "AG-REPORTING-01",
+      "trigger": "ResultChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A10",
+      "name": "Traceability-Matrix",
+      "folder": "07_Metrics_Traceability_Drift/01_Traceability",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TRACEABILITY",
+      "templateVersion": "1.0",
+      "agentId": "AG-TRACE-01",
+      "trigger": "RequirementChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A11",
+      "name": "Risiko- und Eskalationsregister",
+      "folder": "06_Defects_Risks/02_Risks",
+      "gate": "QG200/QG400/QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-RISK-REGISTER",
+      "templateVersion": "1.0",
+      "agentId": "AG-RISK-01",
+      "trigger": "RiskChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG200",
+          "QG400",
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A12",
+      "name": "Coverage-Report",
+      "folder": "07_Metrics_Traceability_Drift/02_Metrics",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-COVERAGE",
+      "templateVersion": "1.0",
+      "agentId": "AG-TRACE-01",
+      "trigger": "TestChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A13",
+      "name": "Defect-Register",
+      "folder": "06_Defects_Risks/01_Defects",
+      "gate": "QG400/QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-DEFECT-REGISTER",
+      "templateVersion": "1.0",
+      "agentId": "AG-DEFECT-01",
+      "trigger": "DefectChanged",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400",
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A14",
+      "name": "Teststatusbericht",
+      "folder": "07_Metrics_Traceability_Drift/02_Metrics",
+      "gate": "QG400",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-STATUS-REPORT",
+      "templateVersion": "1.0",
+      "agentId": "AG-REPORTING-01",
+      "trigger": "Weekly",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400"
+        ]
+      }
+    },
+    {
+      "id": "A15",
+      "name": "Testabschlussbericht",
+      "folder": "09_Acceptance_Handover/02_Test_Completion",
+      "gate": "QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-TEST-COMPLETION",
+      "templateVersion": "1.0",
+      "agentId": "AG-REPORTING-01",
+      "trigger": "TestCompleted",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A16",
+      "name": "Quality-Gate-Assessment",
+      "folder": "08_Quality_Gates",
+      "gate": "QG200/QG400/QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-QG-ASSESSMENT",
+      "templateVersion": "1.0",
+      "agentId": "AG-QUALITY-01",
+      "trigger": "GateReached",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG200",
+          "QG400",
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A17",
+      "name": "Performance- und Kapazitätsnachweis",
+      "folder": "05_Test_Execution/02_Results",
+      "gate": "QG400/QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-PERFORMANCE",
+      "templateVersion": "1.0",
+      "agentId": "AG-PERFORMANCE-01",
+      "trigger": "PerformanceExecuted",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400",
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A18",
+      "name": "Security-Testnachweis",
+      "folder": "05_Test_Execution/02_Results",
+      "gate": "QG400/QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-SECURITY",
+      "templateVersion": "1.0",
+      "agentId": "AG-SECURITY-01",
+      "trigger": "SecurityExecuted",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG400",
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A19",
+      "name": "Abnahmeprotokoll",
+      "folder": "09_Acceptance_Handover/01_Acceptance",
+      "gate": "QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-ACCEPTANCE",
+      "templateVersion": "1.0",
+      "agentId": "AG-QUALITY-01",
+      "trigger": "AcceptanceRequested",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG600"
+        ]
+      }
+    },
+    {
+      "id": "A20",
+      "name": "Lessons Learned und Übergabe",
+      "folder": "09_Acceptance_Handover/03_Handover",
+      "gate": "QG600",
+      "status": "NOT_STARTED",
+      "mandatory": true,
+      "owner": "TBD",
+      "reviewer": "TBD",
+      "approver": "TBD",
+      "dueDate": "",
+      "templateId": "TPL-HANDOVER",
+      "templateVersion": "1.0",
+      "agentId": "AG-REPORTING-01",
+      "trigger": "HandoverStarted",
+      "sync": {
+        "status": "NOT_CONFIGURED",
+        "lastSync": null,
+        "sourceVersion": null
+      },
+      "drift": {
+        "status": "UNKNOWN",
+        "score": null,
+        "checkedAt": null
+      },
+      "evidenceStrength": "NO_EVIDENCE",
+      "trace": {
+        "requirements": [],
+        "risks": [],
+        "testConditions": [],
+        "testCases": [],
+        "executions": [],
+        "results": [],
+        "defects": [],
+        "retests": [],
+        "acceptance": [],
+        "qualityGates": [
+          "QG600"
+        ]
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "AG-TSTRATEGY-01",
+      "role": "Test Strategy Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-PLANNING-01",
+      "role": "Test Planning Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-CASE-01",
+      "role": "Test Design Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-DATA-01",
+      "role": "Test Data Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-ENV-01",
+      "role": "Environment Readiness Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-EXECUTION-01",
+      "role": "Test Execution Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-TRACE-01",
+      "role": "Traceability & Coverage Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-RISK-01",
+      "role": "Risk Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-DEFECT-01",
+      "role": "Defect Intelligence Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-REPORTING-01",
+      "role": "Reporting Agent",
+      "mode": "assistive",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-QUALITY-01",
+      "role": "Quality Gate Agent",
+      "mode": "advisory",
+      "version": "1.0",
+      "humanAccountability": "Gate-Freigabe nur durch Approver"
+    },
+    {
+      "id": "AG-PERFORMANCE-01",
+      "role": "Performance Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Owner/Reviewer/Approver bleiben menschlich"
+    },
+    {
+      "id": "AG-SECURITY-01",
+      "role": "Security Agent",
+      "mode": "bounded",
+      "version": "1.0",
+      "humanAccountability": "Fachstelle prüft Security-Risiken"
+    }
+  ],
+  "templates": [
+    {
+      "id": "TPL-TEST-CONCEPT",
+      "name": "Testkonzept",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "02_Test_Planning/01_Strategy/A01_Testkonzept.md"
+    },
+    {
+      "id": "TPL-TEST-PLAN",
+      "name": "Testplan und Terminplan",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "02_Test_Planning/02_Plan_Schedule/A02_Testplan_und_Terminplan.md"
+    },
+    {
+      "id": "TPL-SCENARIOS",
+      "name": "Testbedingungen und Testszenarien",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "03_Test_Analysis_Design/01_Conditions_Scenarios/A03_Testbedingungen_und_Testszenarien.md"
+    },
+    {
+      "id": "TPL-TEST-CASES",
+      "name": "Testfälle",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "03_Test_Analysis_Design/02_Test_Cases/A04_Testfälle.md"
+    },
+    {
+      "id": "TPL-TEST-DATA",
+      "name": "Testdatenkonzept",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "03_Test_Analysis_Design/03_Test_Data/A05_Testdatenkonzept.md"
+    },
+    {
+      "id": "TPL-ENV-READINESS",
+      "name": "Testumgebungs-Readiness",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "04_Test_Implementation/02_Environment/A06_Testumgebungs-Readiness.md"
+    },
+    {
+      "id": "TPL-EXECUTION-PLAN",
+      "name": "Testdurchführungsplan",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "05_Test_Execution/01_Cycles/A07_Testdurchführungsplan.md"
+    },
+    {
+      "id": "TPL-EXECUTION-LOG",
+      "name": "Testprotokolle",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "05_Test_Execution/01_Cycles/A08_Testprotokolle.md"
+    },
+    {
+      "id": "TPL-TEST-RESULTS",
+      "name": "Testergebnisse",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "05_Test_Execution/02_Results/A09_Testergebnisse.md"
+    },
+    {
+      "id": "TPL-TRACEABILITY",
+      "name": "Traceability-Matrix",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "07_Metrics_Traceability_Drift/01_Traceability/A10_Traceability-Matrix.md"
+    },
+    {
+      "id": "TPL-RISK-REGISTER",
+      "name": "Risiko- und Eskalationsregister",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "06_Defects_Risks/02_Risks/A11_Risiko-_und_Eskalationsregister.md"
+    },
+    {
+      "id": "TPL-COVERAGE",
+      "name": "Coverage-Report",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "07_Metrics_Traceability_Drift/02_Metrics/A12_Coverage-Report.md"
+    },
+    {
+      "id": "TPL-DEFECT-REGISTER",
+      "name": "Defect-Register",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "06_Defects_Risks/01_Defects/A13_Defect-Register.md"
+    },
+    {
+      "id": "TPL-STATUS-REPORT",
+      "name": "Teststatusbericht",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "07_Metrics_Traceability_Drift/02_Metrics/A14_Teststatusbericht.md"
+    },
+    {
+      "id": "TPL-TEST-COMPLETION",
+      "name": "Testabschlussbericht",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "09_Acceptance_Handover/02_Test_Completion/A15_Testabschlussbericht.md"
+    },
+    {
+      "id": "TPL-QG-ASSESSMENT",
+      "name": "Quality-Gate-Assessment",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "08_Quality_Gates/A16_Quality-Gate-Assessment.md"
+    },
+    {
+      "id": "TPL-PERFORMANCE",
+      "name": "Performance- und Kapazitätsnachweis",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "05_Test_Execution/02_Results/A17_Performance-_und_Kapazitätsnachweis.md"
+    },
+    {
+      "id": "TPL-SECURITY",
+      "name": "Security-Testnachweis",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "05_Test_Execution/02_Results/A18_Security-Testnachweis.md"
+    },
+    {
+      "id": "TPL-ACCEPTANCE",
+      "name": "Abnahmeprotokoll",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "09_Acceptance_Handover/01_Acceptance/A19_Abnahmeprotokoll.md"
+    },
+    {
+      "id": "TPL-HANDOVER",
+      "name": "Lessons Learned und Übergabe",
+      "version": "1.0",
+      "source": "Local project template",
+      "path": "09_Acceptance_Handover/03_Handover/A20_Lessons_Learned_und_Übergabe.md"
+    }
+  ],
+  "qualityGates": {
+    "QG200": [
+      {
+        "criterion": "Requirements-Baseline versioniert und freigegeben",
+        "threshold": "100 % der in-scope Anforderungen freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Akzeptanzkriterien testbar und eindeutig",
+        "threshold": "100 % der verpflichtenden Anforderungen",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Risiken bewertet und High/Critical kontrolliert",
+        "threshold": "0 unkontrollierte Critical; High mit Owner/Termin",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Testkonzept und Testplan geprüft",
+        "threshold": "A01 und A02 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Traceability bis Testbedingung hergestellt",
+        "threshold": "100 % der verpflichtenden Anforderungen",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ],
+    "QG400": [
+      {
+        "criterion": "Testfälle zu Anforderungen und Risiken verknüpft",
+        "threshold": "100 % Pflichtumfang",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Testumgebung und Testdaten bereit",
+        "threshold": "Readiness bestätigt",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Pflichttests ausgeführt",
+        "threshold": "100 % oder formal akzeptierte Ausnahme",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Keine unkontrollierten Critical/High Defects",
+        "threshold": "Critical = 0; High kontrolliert",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Retest- und Regressionsevidenz vorhanden",
+        "threshold": "100 % geschlossener relevanter Defects",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Performance- und Security-Kriterien erfüllt",
+        "threshold": "Projekt-Akzeptanzkriterien erfüllt",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ],
+    "QG600": [
+      {
+        "criterion": "Testabschlussbericht freigegeben",
+        "threshold": "A15 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Restrisiken explizit akzeptiert",
+        "threshold": "Alle High-Risiken mit Approver-Entscheid",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Abnahme dokumentiert",
+        "threshold": "A19 freigegeben",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Übergabe, Betrieb und Support vorbereitet",
+        "threshold": "Handover-Checkliste vollständig",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Offene Aktionen mit Owner und Termin",
+        "threshold": "100 % zugeordnet",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      },
+      {
+        "criterion": "Evidence Pack vollständig und archiviert",
+        "threshold": "100 % Mandatory Evidence",
+        "evidence": [],
+        "actual": "MISSING EVIDENCE",
+        "deviation": "Nicht bewertbar",
+        "risk": "HIGH",
+        "owner": "TBD",
+        "dueDate": "",
+        "decision": "NOT ASSESSABLE"
+      }
+    ]
+  },
+  "metrics": {
+    "artifactCoverage": {
+      "value": 0,
+      "unit": "%",
+      "formula": "vorhandene Pflichtartefakte / 20 × 100",
+      "threshold": "100 %",
+      "period": "Initialisierung",
+      "confidence": "HIGH"
+    },
+    "mandatoryEvidence": {
+      "value": 0,
+      "unit": "%",
+      "formula": "belegte Pflichtkriterien / alle Pflichtkriterien × 100",
+      "threshold": "100 %",
+      "period": "Initialisierung",
+      "confidence": "HIGH"
+    },
+    "templateCompliance": {
+      "value": null,
+      "unit": "%",
+      "formula": "konforme Artefakte / geprüfte Artefakte × 100",
+      "threshold": "Projektwert erforderlich",
+      "period": "Initialisierung",
+      "confidence": "LOW"
+    },
+    "staleArtifacts": {
+      "value": null,
+      "unit": "count",
+      "formula": "Artefakte mit drift.status = STALE",
+      "threshold": "0 vor Gate",
+      "period": "Initialisierung",
+      "confidence": "LOW"
+    },
+    "openCriticalFindings": {
+      "value": null,
+      "unit": "count",
+      "formula": "offene Findings Severity Critical",
+      "threshold": "0",
+      "period": "Initialisierung",
+      "confidence": "LOW"
+    }
+  },
+  "risks": [
+    {
+      "id": "R-INIT-001",
+      "level": "HIGH",
+      "impact": 4,
+      "probability": 4,
+      "score": 16,
+      "reason": "Originale TEST-001-SPA und deren exakte Datenstruktur lagen bei der Ableitung nicht vor.",
+      "owner": "Project Owner (TBD)",
+      "dueDate": "",
+      "mitigation": "Diff gegen Original-TEST-001 durchführen und Migration bestätigen.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R-INIT-002",
+      "level": "HIGH",
+      "impact": 4,
+      "probability": 3,
+      "score": 12,
+      "reason": "Owner, Reviewer, Approver, Release und Akzeptanzschwellen sind noch nicht projektspezifisch befüllt.",
+      "owner": "Project Owner (TBD)",
+      "dueDate": "",
+      "mitigation": "Projekt-Setup vervollständigen und Gate-Kriterien genehmigen.",
+      "status": "OPEN"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-001",
+      "source": "Delivery Quality Assurance Services Process",
+      "version": "2.0 / 0002779",
+      "date": "2025-09-29",
+      "owner": "Document Owner: Prashant Kshirsagar",
+      "relevance": "Interne DQA-Grundlage für QG200, QG400, QG600 und Assessment-/Action-Workflow",
+      "freshness": "Final; retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "HIGH"
+    },
+    {
+      "id": "E-002",
+      "source": "Function-Demand-Quality.aspx",
+      "version": "last modified 2025-05-20",
+      "date": "2025-05-20",
+      "owner": "Ralf Thomas",
+      "relevance": "Quality & Compliancy Einstieg und Verweis auf EIMS/Document Control",
+      "freshness": "retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "MEDIUM"
+    },
+    {
+      "id": "E-003",
+      "source": "SKILL.txt – PMO / TAIKI ISTQB & DQA Governance Guardrail",
+      "version": "last modified 2026-11-19",
+      "date": "2026-11-19",
+      "owner": "Frédéric Valette",
+      "relevance": "Dokumentiertes SPA-Modell mit A01–A20, Agents/Templates, Metrics/Drift, Traceability und Import-Migration",
+      "freshness": "retrieved 2026-11-27",
+      "classification": "FACT",
+      "strength": "HIGH"
+    },
+    {
+      "id": "E-004",
+      "source": "Original TEST-001 SPA",
+      "version": "unknown",
+      "date": "unknown",
+      "owner": "unknown",
+      "relevance": "Erforderlich für exakte 1:1-Parität",
+      "freshness": "not provided / not found",
+      "classification": "MISSING EVIDENCE",
+      "strength": "NO EVIDENCE"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "D-001",
+      "dependency": "Original TEST-001 SPA for exact parity validation",
+      "status": "MISSING"
+    },
+    {
+      "id": "D-002",
+      "dependency": "Project-specific roles, dates, acceptance criteria, tool URLs",
+      "status": "TBD"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "date": "2026-11-27",
+      "decision": "TEST-002 baseline generated from documented TAIKI model; no compliance or gate readiness claimed.",
+      "owner": "TAIKI assistant",
+      "approver": "TBD",
+      "status": "DRAFT"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "artifactId": "A01",
+    "trigger": "RequirementChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A02",
+    "trigger": "PlanChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A03",
+    "trigger": "RequirementChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A04",
+    "trigger": "RequirementChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A05",
+    "trigger": "DataChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A06",
+    "trigger": "EnvironmentChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A07",
+    "trigger": "CyclePlanned",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A08",
+    "trigger": "TestExecuted",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A09",
+    "trigger": "ResultChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A10",
+    "trigger": "RequirementChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A11",
+    "trigger": "RiskChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A12",
+    "trigger": "TestChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A13",
+    "trigger": "DefectChanged",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A14",
+    "trigger": "Weekly",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A15",
+    "trigger": "TestCompleted",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A16",
+    "trigger": "GateReached",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A17",
+    "trigger": "PerformanceExecuted",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A18",
+    "trigger": "SecurityExecuted",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A19",
+    "trigger": "AcceptanceRequested",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  },
+  {
+    "artifactId": "A20",
+    "trigger": "HandoverStarted",
+    "sync": {
+      "status": "NOT_CONFIGURED",
+      "lastSync": null,
+      "sourceVersion": null
+    },
+    "drift": {
+      "status": "UNKNOWN",
+      "score": null,
+      "checkedAt": null
+    }
+  }
+]

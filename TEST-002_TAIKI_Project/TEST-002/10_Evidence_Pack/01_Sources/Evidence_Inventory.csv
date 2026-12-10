@@ -1,0 +1,5 @@
+﻿id,source,version,date,owner,relevance,freshness,classification,strength
+E-001,Delivery Quality Assurance Services Process,2.0 / 0002779,2025-09-29,Document Owner: Prashant Kshirsagar,"Interne DQA-Grundlage für QG200, QG400, QG600 und Assessment-/Action-Workflow",Final; retrieved 2026-11-27,FACT,HIGH
+E-002,Function-Demand-Quality.aspx,last modified 2025-05-20,2025-05-20,Ralf Thomas,Quality & Compliancy Einstieg und Verweis auf EIMS/Document Control,retrieved 2026-11-27,FACT,MEDIUM
+E-003,SKILL.txt – PMO / TAIKI ISTQB & DQA Governance Guardrail,last modified 2026-11-19,2026-11-19,Frédéric Valette,"Dokumentiertes SPA-Modell mit A01–A20, Agents/Templates, Metrics/Drift, Traceability und Import-Migration",retrieved 2026-11-27,FACT,HIGH
+E-004,Original TEST-001 SPA,unknown,unknown,unknown,Erforderlich für exakte 1:1-Parität,not provided / not found,MISSING EVIDENCE,NO EVIDENCE

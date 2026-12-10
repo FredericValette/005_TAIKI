@@ -1,0 +1,142 @@
+[
+  {
+    "id": "TPL-TEST-CONCEPT",
+    "name": "Testkonzept",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "02_Test_Planning/01_Strategy/A01_Testkonzept.md"
+  },
+  {
+    "id": "TPL-TEST-PLAN",
+    "name": "Testplan und Terminplan",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "02_Test_Planning/02_Plan_Schedule/A02_Testplan_und_Terminplan.md"
+  },
+  {
+    "id": "TPL-SCENARIOS",
+    "name": "Testbedingungen und Testszenarien",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "03_Test_Analysis_Design/01_Conditions_Scenarios/A03_Testbedingungen_und_Testszenarien.md"
+  },
+  {
+    "id": "TPL-TEST-CASES",
+    "name": "Testfälle",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "03_Test_Analysis_Design/02_Test_Cases/A04_Testfälle.md"
+  },
+  {
+    "id": "TPL-TEST-DATA",
+    "name": "Testdatenkonzept",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "03_Test_Analysis_Design/03_Test_Data/A05_Testdatenkonzept.md"
+  },
+  {
+    "id": "TPL-ENV-READINESS",
+    "name": "Testumgebungs-Readiness",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "04_Test_Implementation/02_Environment/A06_Testumgebungs-Readiness.md"
+  },
+  {
+    "id": "TPL-EXECUTION-PLAN",
+    "name": "Testdurchführungsplan",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "05_Test_Execution/01_Cycles/A07_Testdurchführungsplan.md"
+  },
+  {
+    "id": "TPL-EXECUTION-LOG",
+    "name": "Testprotokolle",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "05_Test_Execution/01_Cycles/A08_Testprotokolle.md"
+  },
+  {
+    "id": "TPL-TEST-RESULTS",
+    "name": "Testergebnisse",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "05_Test_Execution/02_Results/A09_Testergebnisse.md"
+  },
+  {
+    "id": "TPL-TRACEABILITY",
+    "name": "Traceability-Matrix",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "07_Metrics_Traceability_Drift/01_Traceability/A10_Traceability-Matrix.md"
+  },
+  {
+    "id": "TPL-RISK-REGISTER",
+    "name": "Risiko- und Eskalationsregister",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "06_Defects_Risks/02_Risks/A11_Risiko-_und_Eskalationsregister.md"
+  },
+  {
+    "id": "TPL-COVERAGE",
+    "name": "Coverage-Report",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "07_Metrics_Traceability_Drift/02_Metrics/A12_Coverage-Report.md"
+  },
+  {
+    "id": "TPL-DEFECT-REGISTER",
+    "name": "Defect-Register",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "06_Defects_Risks/01_Defects/A13_Defect-Register.md"
+  },
+  {
+    "id": "TPL-STATUS-REPORT",
+    "name": "Teststatusbericht",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "07_Metrics_Traceability_Drift/02_Metrics/A14_Teststatusbericht.md"
+  },
+  {
+    "id": "TPL-TEST-COMPLETION",
+    "name": "Testabschlussbericht",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "09_Acceptance_Handover/02_Test_Completion/A15_Testabschlussbericht.md"
+  },
+  {
+    "id": "TPL-QG-ASSESSMENT",
+    "name": "Quality-Gate-Assessment",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "08_Quality_Gates/A16_Quality-Gate-Assessment.md"
+  },
+  {
+    "id": "TPL-PERFORMANCE",
+    "name": "Performance- und Kapazitätsnachweis",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "05_Test_Execution/02_Results/A17_Performance-_und_Kapazitätsnachweis.md"
+  },
+  {
+    "id": "TPL-SECURITY",
+    "name": "Security-Testnachweis",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "05_Test_Execution/02_Results/A18_Security-Testnachweis.md"
+  },
+  {
+    "id": "TPL-ACCEPTANCE",
+    "name": "Abnahmeprotokoll",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "09_Acceptance_Handover/01_Acceptance/A19_Abnahmeprotokoll.md"
+  },
+  {
+    "id": "TPL-HANDOVER",
+    "name": "Lessons Learned und Übergabe",
+    "version": "1.0",
+    "source": "Local project template",
+    "path": "09_Acceptance_Handover/03_Handover/A20_Lessons_Learned_und_Übergabe.md"
+  }
+]
