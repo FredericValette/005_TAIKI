@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "source": "TAIKI Mobile Demo",
+  "fictionalDataOnly": true,
+  "stage": {
+    "stageId": "STAGE-02",
+    "stageName": "Planning",
+    "sequence": 2,
+    "capturedAt": "2026-12-10T10:00:00+01:00",
+    "previousStageId": "STAGE-01"
+  },
+  "project": "TEST-001 - Musterprojekt",
+  "lifecycle": [
+    {"name": "Intake & Scope", "status": "done", "detail": "Anforderung und Prüfziel sind erfasst."},
+    {"name": "Planning", "status": "current", "detail": "Testkonzept und Testplan werden vorbereitet."},
+    {"name": "Design", "status": "planned", "detail": "Noch nicht begonnen."},
+    {"name": "Execution", "status": "planned", "detail": "Noch nicht begonnen."},
+    {"name": "Quality Gate", "status": "planned", "detail": "Noch nicht bewertet."},
+    {"name": "Handover", "status": "planned", "detail": "Noch nicht begonnen."}
+  ],
+  "artifacts": [
+    {"id": "A01-001", "name": "Testkonzept / Teststrategie", "status": "review", "owner": "Fiktives Testteam", "updated": "2026-12-10", "type": "A01"},
+    {"id": "A02-001", "name": "Testplan und Terminplan", "status": "draft", "owner": "Fiktive Testleitung", "updated": "2026-12-10", "type": "A02"}
+  ],
+  "evidence": [],
+  "risks": [
+    {"id": "R-001", "title": "Scope noch nicht freigegeben", "severity": "medium", "likelihood": "possible", "status": "mitigating", "mitigation": "Scope in der Planung bestätigen."}
+  ],
+  "gates": [
+    {"name": "Anforderungen", "state": "Bereit", "tone": "green"},
+    {"name": "Planung", "state": "In Prüfung", "tone": "amber"},
+    {"name": "Quality Gate", "state": "NOT ASSESSABLE", "tone": "amber"}
+  ]
+}

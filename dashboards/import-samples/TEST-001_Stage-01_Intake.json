@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "source": "TAIKI Mobile Demo",
+  "fictionalDataOnly": true,
+  "stage": {
+    "stageId": "STAGE-01",
+    "stageName": "Intake",
+    "sequence": 1,
+    "capturedAt": "2026-12-10T09:00:00+01:00",
+    "previousStageId": null
+  },
+  "project": "TEST-001 - Musterprojekt",
+  "lifecycle": [
+    {"name": "Intake & Scope", "status": "current", "detail": "Anforderung und Prüfziel sind erfasst."},
+    {"name": "Planning", "status": "planned", "detail": "Noch nicht begonnen."},
+    {"name": "Design", "status": "planned", "detail": "Noch nicht begonnen."},
+    {"name": "Execution", "status": "planned", "detail": "Noch nicht begonnen."},
+    {"name": "Quality Gate", "status": "planned", "detail": "Noch nicht bewertet."},
+    {"name": "Handover", "status": "planned", "detail": "Noch nicht begonnen."}
+  ],
+  "artifacts": [
+    {"id": "A01-001", "name": "Testkonzept / Teststrategie", "status": "draft", "owner": "Fiktives Testteam", "updated": "2026-12-10", "type": "A01"}
+  ],
+  "evidence": [],
+  "risks": [
+    {"id": "R-001", "title": "Scope noch nicht freigegeben", "severity": "medium", "likelihood": "possible", "status": "open", "mitigation": "Scope mit Projektleitung bestätigen."}
+  ],
+  "gates": [
+    {"name": "Anforderungen", "state": "In Prüfung", "tone": "amber"},
+    {"name": "Quality Gate", "state": "NOT ASSESSABLE", "tone": "amber"}
+  ]
+}

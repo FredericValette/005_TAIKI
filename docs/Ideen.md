@@ -2,7 +2,7 @@ Frédéric, mit AI Testing (KI-gestütztem Softwaretesten) kannst du den gesamte
 
 Gerade für deine Projekte TAIKI, Testmanagement, Quality Engineering und Testautomatisierung ist das besonders interessant.
 
-# 🚀 10 Möglichkeiten mit AI Testing
+# 🚀 Möglichkeiten mit AI Testing
 
 |Nr.	|Einsatzbereich	|Was die KI für dich tun kann|
 |--|--|---|
@@ -16,12 +16,16 @@ Gerade für deine Projekte TAIKI, Testmanagement, Quality Engineering und Testau
 |8|	🔗 Traceability|	Anforderungen, Testfälle, Ausführungen und Defects verknüpfen|
 |9|	📈 Testreporting|	Automatische Testberichte und Qualitäts-Dashboards erstellen|
 |10	|🛡️ AI Model Testing|	KI-Systeme selbst auf Zuverlässigkeit, Halluzinationen und Robustheit testen|
+
+
 # 🧩 Besonders interessant für dein TAIKI-Projekt
 
 Du könntest einen TAIKI AI Testing Agent entwickeln, der folgende Aufgaben übernimmt:
 
 ```mermaid
+
 flowchart TD
+
     A[Anforderungen] --> B[AI Requirement Analyzer]
     B --> C[AI Test Designer]
     C --> D[Test Case Generator]
@@ -30,6 +34,7 @@ flowchart TD
     F --> G[AI Result Analyzer]
     G --> H[Quality Gates]
     H --> I[TAIKI Dashboard]
+
 ```
 
 Dabei sollte jeder Schritt nachvollziehbar bleiben:
@@ -41,6 +46,7 @@ Dabei sollte jeder Schritt nachvollziehbar bleiben:
     Welche Ergebnisse sind durch Evidence belegt?
     Welche Quality Gates sind PASS, CONDITIONAL oder FAIL?
 💡 Drei konkrete Projekte, die du umsetzen könntest
+
 ## A. AI Test Case Generator
 
 Du gibst eine Anforderung ein. Die KI erzeugt:
@@ -1026,3 +1032,27 @@ Generiert von KI. Achten Sie darauf, die Genauigkeit zu überprüfen.
 - **Shared Materials:** The participants discussed accessing or uploading project information through the relevant team or channel location. The transcript does not record a specific ownership assignment, deadline, or final decision for these materials.
 
 **Folgeaufgaben:**
+
+- [x] Bestehende Python-`unittest`-Tests als Basis für Controller-, Schema-, Skill- und Integrationstests beibehalten; sie laufen bereits in CI.
+- [ ] Testgrenzen festlegen: `unittest` für Komponenten/Verträge, Karate für bestehende UI-Smoke-Tests und Robot Framework für zusätzliche fachliche End-to-End-Abläufe.
+- [ ] Einen Robot-Framework-Pilot für einen Lifecycle-Ablauf umsetzen; RobotCode als VS-Code-Unterstützung nutzen und keine Karate-Szenarien duplizieren.
+- [ ] Nach erfolgreichem Pilot Robot-Framework-Ausführung und Testberichte in CI integrieren.
+
+# Simulation 1
+
+Ich prüfe die statische Gate-Logik und die zugehörigen Risikoeinträge, damit die Erklärung nicht nur den angezeigten Wert, sondern auch seine Ursache benennt.
+
+
+Aktuell ist die Anzeige in der Demo `taiki-mobile-app-prototype.html` fest hinterlegt:
+
+- Sicherheitsstatus: **Bedingt**
+- Freigabedokument: **Fehlt**
+- Konfidenz: **74 %**
+- Zwei offene beziehungsweise begrenzte Risiken
+
+Die **74 % sind eine Demonstrationskonfidenz**, keine Berechnung aus den Ergebnissen. Ebenso wird `CONDITIONAL_GO` derzeit nicht dynamisch berechnet; es ist im HTML vorgegeben.
+
+Nach der Repository-Regel entsteht ein bedingtes Gate, wenn kein blockierender Fehler beziehungsweise kritisches Risiko vorliegt, aber dokumentierte Maßnahmen oder akzeptierte Risiken bestehen: `quality-gate-policy.md`.
+
+Wichtig: Fehlt verpflichtende Evidence, würde das echte Regelmodell laut `quality_gate.py` zunächst `NOT_ASSESSABLE` liefern. Der statische Mobile-Prototyp vereinfacht das bewusst als `CONDITIONAL_GO`, solange die fehlende Freigabedokumentation nur eine Auflage und kein blockierender Gatefehler ist.
+

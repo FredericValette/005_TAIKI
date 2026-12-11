@@ -24,7 +24,7 @@ Einen leicht lokal ausführbaren Mobile-First-Prototyp für TAIKI erstellen. Die
 - [x] Artefaktliste mit Suche/Filter und kompakter Detailansicht ergänzen.
 - [x] Evidence Pack mit Quelle, Messwert, Schwellenwert, Ergebnis und nachvollziehbaren Hinweisen darstellen.
 - [x] Risiken, Abweichungen und Gate-Readiness gut erkennbar darstellen.
-- [ ] Lade-, Leer-, Fehler- und Bestätigungszustände ergänzen.
+- [x] Lade-, Leer-, Fehler- und Bestätigungszustände ergänzen.
 
 ### 3. Prototyp-Interaktionen umsetzen
 - [x] Navigation zwischen den Hauptansichten ermöglichen.
@@ -33,11 +33,12 @@ Einen leicht lokal ausführbaren Mobile-First-Prototyp für TAIKI erstellen. Die
 - [x] Nicht-produktive Aktionen wie Statuswechsel oder Sync-Simulation klar als Demo kennzeichnen.
 - [x] Optional JSON-Export für die fiktiven Prototypdaten ergänzen.
 - [x] Falls Browser-Speicher genutzt wird, darauf hinweisen und nur Beispieldaten speichern.
-- [ ] Manuellen JSON-Import aus einer lokalen oder aus SharePoint heruntergeladenen Datei ergänzen.
-- [ ] JSON-Struktur und erforderliche Datenfelder für den Import validieren.
-- [ ] Fehlermeldung für ungültige oder nicht zuordbare JSON-Dateien anzeigen.
-- [ ] Importierte Daten klar als externen Testbestand kennzeichnen.
-- [ ] Optional JSON-Export des importierten Testbestands ergänzen.
+- [x] Manuellen JSON-Import aus einer lokalen oder aus SharePoint heruntergeladenen Datei ergänzen.
+- [x] JSON-Struktur und erforderliche Datenfelder für den Import validieren.
+- [x] Fehlermeldung für ungültige oder nicht zuordbare JSON-Dateien anzeigen.
+- [x] Importierte Daten klar als externen Testbestand kennzeichnen.
+- [x] Optional JSON-Export des importierten Testbestands ergänzen.
+- [x] Sechs fortlaufende JSON-Snapshots für die Lifecycle-Etappen bereitstellen.
 
 ### 4. SharePoint-Konfiguration und manueller Import vorbereiten
 - [x] Eine Beispieldatei wie `dashboards/config/taiki-mobile.example.json` mit neutralen Platzhaltern anlegen.
@@ -45,11 +46,11 @@ Einen leicht lokal ausführbaren Mobile-First-Prototyp für TAIKI erstellen. Die
 - [x] Keine realen URLs, Tokens, Zugangsdaten oder vertraulichen Tenant-Informationen committen.
 - [x] Klar dokumentieren: SharePoint-Berechtigungen müssen später unabhängig von der UI durchgesetzt werden.
 - [x] Keine produktiven Lese-/Schreibzugriffe aus dem statischen Frontend implementieren.
-- [ ] Testordner `Shared Documents/My` als manuellen Importpfad dokumentieren.
-- [ ] Testdatei `TEST-001_Testmanagement_Lifecycle_v3.json` auf gültige Struktur und rein fiktive Testdaten prüfen.
-- [ ] Anleitung ergänzen: Datei in SharePoint öffnen, herunterladen und lokal in den Prototyp importieren.
-- [ ] Kein automatischer SharePoint-Zugriff, keine Entra-App-Registrierung und kein Browser-OAuth in der ersten Teststufe.
-- [ ] Automatische Read-only-Anbindung über SharePoint REST/SPFx als spätere Evaluationsstufe dokumentieren.
+- [x] Testordner `Shared Documents/My` als manuellen Importpfad dokumentieren.
+- [x] Testdatei `TEST-001_Testmanagement_Lifecycle_v3.json` auf gültige Struktur und rein fiktive Testdaten prüfen.
+- [x] Anleitung ergänzen: Datei in SharePoint öffnen, herunterladen und lokal in den Prototyp importieren.
+- [x] Kein automatischer SharePoint-Zugriff, keine Entra-App-Registrierung und kein Browser-OAuth in der ersten Teststufe.
+- [x] Automatische Read-only-Anbindung über SharePoint REST/SPFx als spätere Evaluationsstufe dokumentieren.
 
 ### 5. Mobile Qualität und Barrierefreiheit prüfen
 - [ ] Layout bei 320 px bis Tabletbreite prüfen und horizontales Scrollen vermeiden.
@@ -58,11 +59,17 @@ Einen leicht lokal ausführbaren Mobile-First-Prototyp für TAIKI erstellen. Die
 - [ ] Status nicht ausschließlich über Farbe kommunizieren.
 - [ ] Hoch- und Querformat sowie lange Titel und Inhalte testen.
 
-### 6. Dokumentation und Review
+### 6. Automatisierte Tests
+- [x] Bestehende Python-`unittest`-Suiten für Controller-, Schema-, Skill- und Integrationstests als CI-Basis berücksichtigen.
+- [ ] Testgrenzen zwischen `unittest`, den bestehenden Karate-UI-Smoke-Tests und neuen Robot-Framework-Akzeptanztests festlegen.
+- [ ] Robot-Framework-Pilot für einen fachlichen Lifecycle-End-to-End-Ablauf erstellen; RobotCode für Erstellung und Ausführung in VS Code nutzen.
+- [ ] Robot-Framework-Testlauf und Berichte nach erfolgreichem Pilot in CI integrieren.
+
+### 7. Dokumentation und Review
 - [x] Kurze Anleitung zur lokalen Nutzung ergänzen.
 - [x] Zweck, Umfang, Beispieldaten und Einschränkungen dokumentieren.
 - [x] Konfiguration mit Platzhaltern und künftige SharePoint-Anbindung beschreiben.
-- [ ] Screenshots oder eine kurze Demo-Beschreibung für den Pull Request erstellen.
+- [x] Screenshots oder eine kurze Demo-Beschreibung für den Pull Request erstellen.
 - [x] HTML-Datei und Dokumentation gegen den bestehenden TAIKI-Inhalt auf Konsistenz prüfen.
 - [ ] Pull Request gegen `main` erstellen und Review abwarten.
 
@@ -84,6 +91,6 @@ Einen leicht lokal ausführbaren Mobile-First-Prototyp für TAIKI erstellen. Die
 - [x] Alle angezeigten Daten sind erkennbar fiktiv.
 - [x] Es befinden sich keine Secrets oder produktiven SharePoint-Links im Repository.
 - [x] Die vorbereitete Konfiguration ist nur ein Muster und löst keine produktiven Zugriffe aus.
-- [ ] Eine lokale oder aus SharePoint heruntergeladene JSON-Testdatei kann im Prototyp importiert werden.
-- [ ] Ungültige JSON-Dateien werden sicher abgefangen und mit einer verständlichen Fehlermeldung behandelt.
+- [x] Eine lokale oder aus SharePoint heruntergeladene JSON-Testdatei kann im Prototyp importiert werden.
+- [x] Ungültige JSON-Dateien werden sicher abgefangen und mit einer verständlichen Fehlermeldung behandelt.
 - [x] Einschränkungen und nächste Schritte sind dokumentiert.

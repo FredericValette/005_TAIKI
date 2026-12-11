@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "source": "TAIKI Mobile Demo",
+  "fictionalDataOnly": true,
+  "stage": {
+    "stageId": "STAGE-04",
+    "stageName": "Execution",
+    "sequence": 4,
+    "capturedAt": "2026-12-10T12:00:00+01:00",
+    "previousStageId": "STAGE-03"
+  },
+  "project": "TEST-001 - Musterprojekt",
+  "lifecycle": [
+    {"name": "Intake & Scope", "status": "done", "detail": "Anforderung und Prüfziel sind erfasst."},
+    {"name": "Planning", "status": "done", "detail": "Testkonzept und Testplan sind vorbereitet."},
+    {"name": "Design", "status": "done", "detail": "Testbedingungen, Testfälle und Daten sind erstellt."},
+    {"name": "Execution", "status": "current", "detail": "Automatisierte und manuelle Tests werden ausgeführt."},
+    {"name": "Quality Gate", "status": "planned", "detail": "Noch nicht bewertet."},
+    {"name": "Handover", "status": "planned", "detail": "Noch nicht begonnen."}
+  ],
+  "artifacts": [
+    {"id": "A01-001", "name": "Testkonzept / Teststrategie", "status": "ready", "owner": "Fiktives Testteam", "updated": "2026-12-10", "type": "A01"},
+    {"id": "A04-001", "name": "Testfälle", "status": "ready", "owner": "Fiktives Testteam", "updated": "2026-12-10", "type": "A04"},
+    {"id": "A07-001", "name": "Testausführung", "status": "review", "owner": "Fiktives Ausführungsteam", "updated": "2026-12-10", "type": "A07"},
+    {"id": "A13-001", "name": "Defect-Register", "status": "draft", "owner": "Fiktives Defect-Team", "updated": "2026-12-10", "type": "A13"}
+  ],
+  "evidence": [
+    {"id": "EV-EX-001", "kind": "test_result", "source": "Demo-Playwright-Suite", "summary": "Fiktive visuelle Regressionstests.", "value": "18/20 bestanden", "threshold": ">= 19/20", "result": "Bedingt", "limitations": ["Keine reale Produktionsumgebung", "Nur synthetische Daten"]},
+    {"id": "EV-EX-002", "kind": "metric", "source": "Demo-Performance-Kanal", "summary": "Fiktive Antwortzeit p95.", "value": "1,8 s", "threshold": "<= 2,0 s", "result": "Erfüllt", "limitations": ["Beispielmessung"]}
+  ],
+  "risks": [
+    {"id": "R-002", "title": "Zwei Regressionstests nicht erfolgreich", "severity": "high", "likelihood": "likely", "status": "mitigating", "mitigation": "Befunde analysieren und gezielte Retests durchführen."},
+    {"id": "R-003", "title": "Security-Konfiguration offen", "severity": "medium", "likelihood": "possible", "status": "open", "mitigation": "Sicherheitsfreigabe vor Gate-Review ergänzen."}
+  ],
+  "gates": [
+    {"name": "Testentwurf", "state": "Bereit", "tone": "green"},
+    {"name": "Testausführung", "state": "Bedingt", "tone": "amber"},
+    {"name": "Quality Gate", "state": "NOT ASSESSABLE", "tone": "amber"}
+  ]
+}

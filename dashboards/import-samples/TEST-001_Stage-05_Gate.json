@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "source": "TAIKI Mobile Demo",
+  "fictionalDataOnly": true,
+  "stage": {
+    "stageId": "STAGE-05",
+    "stageName": "Gate",
+    "sequence": 5,
+    "capturedAt": "2026-12-10T13:00:00+01:00",
+    "previousStageId": "STAGE-04"
+  },
+  "project": "TEST-001 - Musterprojekt",
+  "lifecycle": [
+    {"name": "Intake & Scope", "status": "done", "detail": "Anforderung und Prüfziel sind erfasst."},
+    {"name": "Planning", "status": "done", "detail": "Testkonzept und Testplan sind vorbereitet."},
+    {"name": "Design", "status": "done", "detail": "Testbedingungen, Testfälle und Daten sind erstellt."},
+    {"name": "Execution", "status": "done", "detail": "Automatisierte und manuelle Tests wurden ausgeführt."},
+    {"name": "Quality Gate", "status": "current", "detail": "CONDITIONAL_GO wird unter Auflagen bewertet."},
+    {"name": "Handover", "status": "planned", "detail": "Nach Gate-Entscheidung."}
+  ],
+  "artifacts": [
+    {"id": "A07-001", "name": "Testausführung", "status": "ready", "owner": "Fiktives Ausführungsteam", "updated": "2026-12-10", "type": "A07"},
+    {"id": "A10-001", "name": "Traceability-Matrix", "status": "ready", "owner": "Fiktive Testanalyse", "updated": "2026-12-10", "type": "A10"},
+    {"id": "A12-001", "name": "Quality-Gate-Assessment", "status": "review", "owner": "Fiktive Freigabestelle", "updated": "2026-12-10", "type": "A12"},
+    {"id": "A13-001", "name": "Defect-Register", "status": "review", "owner": "Fiktives Defect-Team", "updated": "2026-12-10", "type": "A13"}
+  ],
+  "evidence": [
+    {"id": "EV-GT-001", "kind": "test_result", "source": "Demo-Retest-Suite", "summary": "Fiktiver Retest der offenen Regressionen.", "value": "19/20 bestanden", "threshold": ">= 19/20", "result": "Erfüllt", "limitations": ["Keine reale Produktionsumgebung"]},
+    {"id": "EV-GT-002", "kind": "metric", "source": "Demo-Security-Review", "summary": "Offener fiktiver Config-Hinweis.", "value": "1 Befund", "threshold": "0 kritische Befunde", "result": "Bedingt", "limitations": ["Keine echten Systeme geprüft"]}
+  ],
+  "risks": [
+    {"id": "R-002", "title": "Eine Regression ist noch in Retest-Prüfung", "severity": "medium", "likelihood": "possible", "status": "mitigating", "mitigation": "Finalen Retest vor Übergabe bestätigen."},
+    {"id": "R-003", "title": "Security-Konfiguration offen", "severity": "medium", "likelihood": "possible", "status": "mitigating", "mitigation": "Konfigurationsfreigabe als Auflage dokumentieren."}
+  ],
+  "gates": [
+    {"name": "Qualität", "state": "Bereit", "tone": "green"},
+    {"name": "Sicherheit", "state": "Bedingt", "tone": "amber"},
+    {"name": "Evidence-Abdeckung", "state": "Bereit", "tone": "green"},
+    {"name": "Freigabedokument", "state": "In Prüfung", "tone": "amber"}
+  ]
+}

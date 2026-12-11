@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "source": "TAIKI Mobile Demo",
+  "fictionalDataOnly": true,
+  "stage": {
+    "stageId": "STAGE-06",
+    "stageName": "Completion",
+    "sequence": 6,
+    "capturedAt": "2026-12-10T14:00:00+01:00",
+    "previousStageId": "STAGE-05"
+  },
+  "project": "TEST-001 - Musterprojekt",
+  "lifecycle": [
+    {"name": "Intake & Scope", "status": "done", "detail": "Anforderung und Prüfziel sind erfasst."},
+    {"name": "Planning", "status": "done", "detail": "Testkonzept und Testplan sind vorbereitet."},
+    {"name": "Design", "status": "done", "detail": "Testbedingungen, Testfälle und Daten sind erstellt."},
+    {"name": "Execution", "status": "done", "detail": "Automatisierte und manuelle Tests wurden ausgeführt."},
+    {"name": "Quality Gate", "status": "done", "detail": "CONDITIONAL_GO mit dokumentierten Auflagen."},
+    {"name": "Handover", "status": "done", "detail": "Abnahme, Lessons Learned und Executive Summary sind abgeschlossen."}
+  ],
+  "artifacts": [
+    {"id": "A12-001", "name": "Quality-Gate-Assessment", "status": "ready", "owner": "Fiktive Freigabestelle", "updated": "2026-12-10", "type": "A12"},
+    {"id": "A15-001", "name": "Testabschlussbericht", "status": "ready", "owner": "Fiktive Testleitung", "updated": "2026-12-10", "type": "A15"},
+    {"id": "A19-001", "name": "Abnahmeprotokoll", "status": "ready", "owner": "Fiktive Abnahmestelle", "updated": "2026-12-10", "type": "A19"},
+    {"id": "A20-001", "name": "Lessons Learned und Übergabe", "status": "ready", "owner": "Fiktives Projektteam", "updated": "2026-12-10", "type": "A20"}
+  ],
+  "evidence": [
+    {"id": "EV-CM-001", "kind": "test_result", "source": "Demo-Abschlussbericht", "summary": "Fiktive Abschlussprüfung mit dokumentierten Auflagen.", "value": "CONDITIONAL_GO", "threshold": "Auflagen akzeptiert", "result": "Erfüllt", "limitations": ["Nur synthetische Abschlussdaten"]},
+    {"id": "EV-CM-002", "kind": "document", "source": "Demo-Abnahmeprotokoll", "summary": "Fiktive Übergabe- und Lessons-Learned-Dokumentation.", "value": "Vollständig", "threshold": "Vollständig", "result": "Erfüllt", "limitations": ["Keine reale Abnahme"]}
+  ],
+  "risks": [
+    {"id": "R-003", "title": "Security-Konfiguration als Übergabeauflage", "severity": "medium", "likelihood": "possible", "status": "accepted", "mitigation": "Auflage bis nach dem Übergabetermin verfolgen."}
+  ],
+  "gates": [
+    {"name": "Qualität", "state": "Bereit", "tone": "green"},
+    {"name": "Sicherheit", "state": "Bedingt", "tone": "amber"},
+    {"name": "Evidence-Abdeckung", "state": "Bereit", "tone": "green"},
+    {"name": "Freigabedokument", "state": "Bereit", "tone": "green"}
+  ]
+}
