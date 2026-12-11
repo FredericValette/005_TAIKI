@@ -51,23 +51,23 @@ Die Struktur verwendet das dokumentierte TAIKI-Modell. Da die konkrete Original-
 
 Quality / Test Status
 Projektstruktur
-TEST-002/
-├── 00_Project_Setup/
-├── 01_Requirements/
-├── 02_Test_Planning/
-├── 03_Test_Analysis_Design/
-├── 04_Test_Implementation/
-├── 05_Test_Execution/
-├── 06_Defects_Risks/
-├── 07_Metrics_Traceability_Drift/
-├── 08_Quality_Gates/
-│   ├── QG200_Requirements/
-│   ├── QG400_Testing/
-│   └── QG600_Handover/
-├── 09_Acceptance_Handover/
-├── 10_Evidence_Pack/
-├── 11_Agents_Templates/
-└── 12_SPA/
+	TEST-002/
+	├── 00_Project_Setup/
+	├── 01_Requirements/
+	├── 02_Test_Planning/
+	├── 03_Test_Analysis_Design/
+	├── 04_Test_Implementation/
+	├── 05_Test_Execution/
+	├── 06_Defects_Risks/
+	├── 07_Metrics_Traceability_Drift/
+	├── 08_Quality_Gates/
+	│   ├── QG200_Requirements/
+	│   ├── QG400_Testing/
+	│   └── QG600_Handover/
+	├── 09_Acceptance_Handover/
+	├── 10_Evidence_Pack/
+	├── 11_Agents_Templates/
+	└── 12_SPA/
 
 
 Enthalten sind unter anderem:
@@ -83,20 +83,20 @@ SPA-Anpassungen
 
 Die SPA wurde auf TEST-002 umgestellt und enthält:
 
-Dashboard
-Aufgaben und Coverage
-Artefakte A01–A20
-Test Lifecycle
-Agents & Templates
-Metrics & Drift
-Projektstruktur
-Quality Gates
-Rollen & Anforderungen
-Projekt-Setup
+	Dashboard
+	Aufgaben und Coverage
+	Artefakte A01–A20
+	Test Lifecycle
+	Agents & Templates
+	Metrics & Drift
+	Projektstruktur
+	Quality Gates
+	Rollen & Anforderungen
+	Projekt-Setup
 
 Zusätzlich umgesetzt:
 
-validate → migrate → normalize → integrity check → import
+	validate → migrate → normalize → integrity check → import
 lokales Speichern und JSON-Export/-Import
 Filterung nach Artefaktstatus und Quality Gate
 Trennung von Agent, Owner, Reviewer und Approver
@@ -125,9 +125,9 @@ Open Critical Findings	UNKNOWN	offene Findings mit Severity Critical	0	LOW
 Die Werte 0 % bedeuten hier initial noch nicht belegt, nicht fehlgeschlagene Tests.
 
 Risks
-Risiko	Einstufung	Exposure	Auswirkung	KontrolleOriginal-TEST-001-SPA fehlt	HIGH	4 × 4 = 16	Keine bestätigte 1:1-Parität	Original bereitstellen und strukturierten Diff durchführen
-Projektspezifische Rollen, Release, Termine und Akzeptanzkriterien fehlen	HIGH	4 × 3 = 12	Gates und Freigabeverantwortung nicht belastbar	Projekt-Setup vervollständigen und genehmigen
-Noch keine Requirements-, Test-, Defect- oder Abnahme-Evidenz	HIGH	noch zu bestätigen	Test- und Lieferreife nicht bewertbar	Evidence Pack befüllen und Traceability prüfen
+		Risiko	Einstufung	Exposure	Auswirkung	KontrolleOriginal-TEST-001-SPA fehlt	HIGH	4 × 4 = 16	Keine bestätigte 1:1-Parität	Original bereitstellen und strukturierten Diff durchführen
+		Projektspezifische Rollen, Release, Termine und Akzeptanzkriterien fehlen	HIGH	4 × 3 = 12	Gates und Freigabeverantwortung nicht belastbar	Projekt-Setup vervollständigen und genehmigen
+		Noch keine Requirements-, Test-, Defect- oder Abnahme-Evidenz	HIGH	noch zu bestätigen	Test- und Lieferreife nicht bewertbar	Evidence Pack befüllen und Traceability prüfen
 
 Die Exposure-Werte sind initiale Arbeitsbewertungen und müssen vom Project Owner bestätigt werden.
 
